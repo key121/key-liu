@@ -1,3 +1,9 @@
+# 劉展麟個人品牌網站（已遷移）
+
+此站已改為自動跳轉到新版個人頁：[https://pro1000.cc/blog/about/](https://pro1000.cc/blog/about/)。舊網址 `https://key121.github.io/key-liu/` 會保留並導向新頁，避免既有連結失效。
+
+---
+
 # 劉展麟｜個人品牌網站
 
 中信房屋 冠軍商仲 微笑台北店 店協理 劉展麟 的個人網站（純靜態 HTML/CSS/JS，無需建置），部署於 GitHub Pages：
